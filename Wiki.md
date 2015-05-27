@@ -1,5 +1,4 @@
-# Example Output #
-Here are some examples of the types of textures you can create with drex. 
+# Example Outputs #
 
 This example shows the drex output for different olivine slip systems.
  
